@@ -1,0 +1,14 @@
+{
+  "name": "HOME Token",
+  "symbol": "HOME",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "HOME is a reward token distributed by Binance during the Word of the Day event.",
+  "website": "https://www.binance.com",
+  "explorer": "https://bscscan.com/token/0xC99165c091254fbC9E78d4f9852eb157E59dD1c9",
+  "status": "active",
+  "id": "0xC99165c091254fbC9E78d4f9852eb157E59dD1c9"
+}
+git add .
+git commit -m "Add HOME token logo and info.json"
+git push origin <branch-name>
